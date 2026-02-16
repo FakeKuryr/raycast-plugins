@@ -1,0 +1,4 @@
+interface:
+  display_name: "Raycast Plugin Dev"
+  short_description: "Build and maintain Raycast plugins in this monorepo"
+  default_prompt: "Use $raycast-plugin-dev to implement and verify a Raycast plugin feature in this repository."

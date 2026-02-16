@@ -1,0 +1,18 @@
+{
+  "name": "raycast-plugins-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Monorepo for Raycast plugins and shared tooling",
+  "workspaces": [
+    "plugins/*"
+  ],
+  "scripts": {
+    "bootstrap": "npm install --workspaces --include-workspace-root",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "dev:pet-snippets": "npm -w plugins/pet-snippets run dev",
+    "build:pet-snippets": "npm -w plugins/pet-snippets run build",
+    "lint:pet-snippets": "npm -w plugins/pet-snippets run lint"
+  }
+}
+

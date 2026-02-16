@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bilingual Docs Sync"
+  short_description: "Keep English-first docs and Chinese translations aligned"
+  default_prompt: "Use $docs-sync-bilingual to update English docs and keep all .zh.md files in sync."
